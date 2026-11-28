@@ -1,0 +1,31 @@
+MůjTV – NÁVOD PRO WINDOWS (asi 15 minut, většinu udělá počítač sám)
+=====================================================================
+
+A) JEDNOU: nech GitHub postavit aplikaci (zdarma)
+   1. Jdi na https://github.com a zaregistruj se (nebo se přihlas).
+   2. Vpravo nahoře "+" > "New repository". Název: MujTV, nech "Public", klikni "Create repository".
+   3. Klikni na odkaz "uploading an existing file".
+   4. Otevři rozbalenou složku MujTV, označ VŠECHNO uvnitř (Ctrl+A, včetně složky .github)
+      a přetáhni to do okna prohlížeče. Dole klikni "Commit changes".
+   5. Nahoře záložka "Actions" – počkej, až se objeví zelená fajfka (3–5 min).
+      Hotovo: aplikace je v sekci "Releases" a NASTAVIT.bat si ji stáhne sám.
+
+B) NA TELEVIZI zapni ladění (jen ovladačem)
+   1. Nastavení > Systém > Informace > 7x klikni na "Sestavení OS Android TV"
+      (objeví se "Nyní jste vývojář").
+   2. Nastavení > Systém > Možnosti pro vývojáře > zapni "Ladění USB"
+      (pokud tam je i "Síťové ladění" / "Bezdrátové ladění", zapni ho taky).
+   TV i počítač musí být ve stejné domácí síti (stejný router).
+
+C) NA POČÍTAČI
+   1. Dvojklik na NASTAVIT.bat
+      (když Windows napíše "Systém Windows ochránil počítač": Další informace > Přesto spustit).
+   2. Zadej název repozitáře z kroku A, např.  tvojejmeno/MujTV
+   3. Skript sám: stáhne nástroje, najde televizi, připojí se, nainstaluje MůjTV,
+      otevře na TV Obchod Play pro Kodi / Prime Video / YouTube / Oneplay / Twitch
+      (na TV jen zmáčkneš "Instalovat") a nabídne vyčištění od reklam.
+   4. Až se na TV objeví "Povolit ladění USB?", zaškrtni "Vždy povolit" a dej POVOLIT.
+
+NA KONCI na TV vypni "Ladění USB".
+
+VRÁTIT ZPĚT: dvojklik na OBNOVIT.bat (zapne vše vypnuté, vrátí původní domovskou obrazovku).
